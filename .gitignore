@@ -58,3 +58,6 @@ data/
 *.gz
 *.xls
 *.xlsx
+
+# uv virtualenv
+.venv/
